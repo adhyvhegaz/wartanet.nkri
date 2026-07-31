@@ -1,0 +1,70 @@
+/* RESET & FONT */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: url('../img/4.jpeg') no-repeat center center fixed;
+    background-size: cover;
+}
+
+/* OVERLAY AGAR TEKS JELAS */
+.overlay {
+    background: rgba(0, 0, 0, 0.65);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* CARD LOGIN / FORM */
+.card {
+    border-radius: 12px;
+    border: none;
+}
+
+/* FORM */
+form {
+    width: 100%;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 2px rgba(13,110,253,.25);
+}
+
+/* BUTTON */
+button, .btn {
+    padding: 10px;
+    border-radius: 6px;
+    font-weight: 500;
+}
+
+/* JUDUL */
+h1, h2, h3 {
+    color: #333;
+    font-weight: 600;
+}
+
+.text-muted {
+    font-size: 14px;
+}
+
+.navbar-wartanet{
+    background:#0b5d8d; /* BIRU WARTANET */
+    height:60px;
+    border-bottom:4px solid #8b0000; /* GARIS MERAH */
+}
+
+.navbar-wartanet .navbar-brand{
+    font-size:22px;
+    letter-spacing:1px;
+}
